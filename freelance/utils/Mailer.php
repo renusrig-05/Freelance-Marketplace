@@ -39,7 +39,7 @@ class Mailer
 
             // Sender
             $mail->setFrom($from, 'Freelance Marketplace');
-            $mail->AddReplyTo("me@paulonteri.com", "Paul Onteri");
+            $mail->AddReplyTo($from, 'Freelance Marketplace');
 
             // Recipients
             $mail->AddAddress($to);

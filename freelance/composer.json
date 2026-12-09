@@ -1,5 +1,5 @@
 {
-    "name": "paulonteri/freelance-marketplace",
+    "name": "renusrig-05/freelance-marketplace",
     "autoload": {
         "psr-4": {
             "app\\": "./"
@@ -9,6 +9,11 @@
         {
             "name": "Paul Onteri",
             "email": "me@paulonteri.com"
+        },
+        {
+            "name": "Renusri Gowrabathina",
+            "email": "Renusrigowrabathina@gmail.com",
+            "role": "Project maintainer"
         }
     ],
     "require": {

@@ -60,7 +60,7 @@ manipulate data using the Model component and interact with the Views to render 
 Clone the repository to your local machine.
 
 ```bash
-git clone https://github.com/paulonteri/freelance-marketplace.git
+git clone https://github.com/renusrig-05/Freelance-Marketplace.git
 ```
 
 ### Local setup without Docker

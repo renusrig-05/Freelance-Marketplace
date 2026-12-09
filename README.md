@@ -2,6 +2,8 @@
 
 This is a digital freelancing marketplace that will connect talented professionals with economic opportunities and give organisations access to affordable and low-risk human capital.
 
+It is built with PHP, MySQL, and JavaScript.
+
 It is created from scratch without any libraries or frameworks (apart from `phpmailer`) as part of a school project.
 
 ![Home page](https://user-images.githubusercontent.com/45426293/174629447-6e24c65e-eea7-40da-bd7a-12a90eddfb37.png)
@@ -317,4 +319,4 @@ Current maintainers:
 
 ## License
 
-[Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
+This repository currently contains both [LICENCE](./LICENCE) (Apache License 2.0) and [LICENSE](./LICENSE) (MIT License) from separate source histories. Their respective scopes have not been reconciled; do not assume one supersedes the other.

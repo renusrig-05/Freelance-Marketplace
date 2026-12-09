@@ -309,14 +309,6 @@ Please make sure to update tests as appropriate.
 
 ---
 
-## Maintainers
-
-Current maintainers:
-
-- Paul Onteri - <https://paulonteri.com>
-
----
-
 ## License
 
 This repository currently contains both [LICENCE](./LICENCE) (Apache License 2.0) and [LICENSE](./LICENSE) (MIT License) from separate source histories. Their respective scopes have not been reconciled; do not assume one supersedes the other.
